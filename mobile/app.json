@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "Wellbeing Quests Demo",
+    "slug": "wellbeing-quests-demo",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "platforms": ["ios", "android"],
+    "sdkVersion": "52.0.0",
+    "newArchEnabled": true
+  }
+}
